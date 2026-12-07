@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es" data-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguimiento y Políticas — SAICA</title>
+  <meta name="description" content="Rastrea tu pedido SAICA en línea y consulta nuestras políticas de envíos nacionales, cambios, devoluciones y privacidad.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#993252">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Top Promo Bar -->
+    <div class="bg-light-primary text-light-on-primary py-gutter-sm px-gutter-md md:px-page-margin">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+        <p class="font-label text-label-sm uppercase tracking-wider">
+          Envíos a toda Colombia · Confección a medida desde Pitalito, Huila
+        </p>
+        <p class="font-label text-label-sm hidden md:block">
+          10% OFF en tu primera compra · Código: SAICA10
+        </p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <a href="../index.html" class="shrink-0 flex items-center" aria-label="SAICA Inicio">
+            <img src="../assets/images/brand/logo-saica-header.png" alt="SAICA by Carolina" width="104" height="44" class="h-10 sm:h-11 w-auto object-contain">
+          </a>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Navegación principal">
+          <a href="../index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Inicio</a>
+          <a href="catalogo.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Colecciones</a>
+          <a href="moda-a-medida.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Moda a medida</a>
+          <a href="../index.html#nuestra-historia" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Nuestra historia</a>
+          <a href="seguimiento.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1">Pedidos y Políticas</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="checkout.html" class="inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span id="header-cart-label">Bolsa (2)</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Seguimiento de Pedidos -->
+      <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-primary">Seguimiento en línea</span>
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">Rastrea tu pedido SAICA</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Consulta el estado de tu confección a medida o envío nacional con tu código de pedido.
+            </p>
+          </div>
+          <form id="track-form" class="flex flex-col sm:flex-row gap-gutter-sm w-full md:w-auto">
+            <input id="track-code" type="text" value="SAICA-2026-0841" aria-label="Código de pedido" class="w-full sm:w-64 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button type="submit" class="px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+              Consultar
+            </button>
+          </form>
+        </div>
+
+        <!-- Order Progress Stepper -->
+        <div id="track-result-card" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+          <!-- Renderizado dinámicamente por tracking.js -->
+        </div>
+      </section>
+
+      <!-- Políticas de la Tienda -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <article id="politicas-envio" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Políticas de envío</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Despachamos a toda Colombia desde Pitalito, Huila. Las prendas en tallas estándar se envían en 24 horas hábiles (entrega en 2–4 días). Las prendas a medida requieren de 5 a 8 días hábiles de confección antes del despacho.
+          </p>
+        </article>
+
+        <article id="cambios-devoluciones" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Cambios y devoluciones</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Tienes hasta 15 días calendario para solicitar cambio de talla en prendas estándar sin uso y con etiquetas. En prendas a medida ofrecemos ajustes de entalle sin costo adicional en nuestro taller. Por higiene, la lencería y trajes de baño no tienen cambio.
+          </p>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Política de privacidad</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            En cumplimiento de la Ley 1581 de 2012 de protección de datos en Colombia, tus datos de contacto, medidas y dirección se utilizan exclusivamente para procesar tu pedido, coordinar envíos y brindarte asesoría personalizada.
+          </p>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Términos y contacto directo</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Taller SAICA: Cra 1 #15-73 tercer piso, Barrio San Rafael, Pitalito, Huila. WhatsApp oficial: +57 314 473 3197 · Instagram y Facebook: @saica_shop. Todos los precios incluyen IVA y se expresan en pesos colombianos (COP).
+          </p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-highest border-t border-light-outline-variant py-gutter-xl px-gutter-md md:px-page-margin">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <img src="../assets/images/brand/logo-saica-footer.png" alt="SAICA" width="141" height="32" class="h-8 w-auto object-contain self-start">
+          <p class="font-body text-body-md text-light-on-surface-variant">SAICA Moda femenina | Diseño y confección a medida. Pitalito, Huila — Colombia.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Colecciones</h3>
+          <a href="catalogo.html?cat=lenceria" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Lencería</a>
+          <a href="catalogo.html?cat=trajes-de-bano" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Trajes de baño</a>
+          <a href="catalogo.html?cat=vestidos" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Vestidos</a>
+          <a href="catalogo.html?cat=formal" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Moda formal y casual</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Atención al cliente</h3>
+          <a href="moda-a-medida.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Pedidos a medida</a>
+          <a href="moda-a-medida.html#faq" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Preguntas frecuentes</a>
+          <a href="seguimiento.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Seguimiento de pedidos</a>
+          <a href="#politicas-envio" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Envíos nacionales</a>
+          <a href="#cambios-devoluciones" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Cambios y devoluciones</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Medios de pago Colombia</h3>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">PSE</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Nequi</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Daviplata</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Visa / Mastercard</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-xs">Instagram · Facebook @saica_shop</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-light-on-surface-variant">© 2026 SAICA by Carolina. Todos los derechos reservados.</p>
+        <p class="font-body text-body-md text-light-on-surface-variant">Compra 100% segura</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/573144733197" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con SAICA" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm px-5 py-3 rounded-full bg-light-tertiary text-light-on-tertiary shadow-lg hover:bg-light-tertiary-container transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span class="font-label text-label-lg">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script src="../assets/js/data/products.js" defer></script>
+  <script src="../assets/js/core/storage.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+  <script src="../assets/js/pages/tracking.js" defer></script>
+</body>
+</html>

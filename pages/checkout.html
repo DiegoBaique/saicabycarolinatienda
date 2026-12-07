@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es" data-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar compra — SAICA Colombia</title>
+  <meta name="description" content="Finaliza tu compra en SAICA Colombia con envío nacional y pago seguro vía PSE, Nequi, Daviplata o tarjeta.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#993252">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Checkout Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="catalogo.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span class="hidden sm:inline">Seguir comprando</span>
+        </a>
+
+        <a href="../index.html" class="shrink-0 flex items-center" aria-label="SAICA Inicio">
+          <img src="../assets/images/brand/logo-saica-header.png" alt="SAICA by Carolina" width="104" height="44" class="h-10 sm:h-11 w-auto object-contain">
+        </a>
+
+        <div class="inline-flex items-center gap-gutter-xs text-light-tertiary font-label text-label-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+          <span>Pago 100% seguro</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs pb-gutter-xl">
+        <span class="font-label text-label-sm uppercase text-light-primary">Finalizar compra</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">Envío y pago en Colombia</h1>
+      </div>
+
+      <form id="checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Buyer, Address, Shipping, Colombia Payment Methods -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+
+          <!-- 1. Información del comprador -->
+          <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">1. Información del comprador</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">Nombre completo</span>
+                <input type="text" required autocomplete="name" placeholder="Ej. Camila Andrea Rojas" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">Cédula de ciudadanía</span>
+                <input type="text" required inputmode="numeric" placeholder="Ej. 1.080.234.567" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">Correo electrónico</span>
+                <input type="email" required autocomplete="email" placeholder="camila@correo.com" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">WhatsApp / Celular</span>
+                <input type="tel" required autocomplete="tel" placeholder="+57 314 000 0000" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+          </section>
+
+          <!-- 2. Dirección de entrega -->
+          <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">2. Dirección de entrega</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">Departamento</span>
+                <select autocomplete="address-level1" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option>Huila</option>
+                  <option>Cundinamarca / Bogotá D.C.</option>
+                  <option>Antioquia</option>
+                  <option>Valle del Cauca</option>
+                  <option>Atlántico</option>
+                  <option>Santander</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface">Ciudad o municipio</span>
+                <input type="text" required autocomplete="address-level2" placeholder="Ej. Pitalito, Neiva, Bogotá" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+                <span class="font-label text-label-lg text-light-on-surface">Dirección completa y barrio</span>
+                <input type="text" required autocomplete="street-address" placeholder="Ej. Cra 4 #12-30, Barrio San Rafael, Apto 202" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+          </section>
+
+          <!-- 3. Método de envío -->
+          <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">3. Método de envío</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <label class="ship-card flex items-center justify-between gap-gutter-md rounded-sm border-2 border-light-primary bg-light-surface-container-low p-gutter-md cursor-pointer">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="radio" name="shipping" value="0" checked class="text-light-primary focus:ring-light-primary">
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-light-on-surface">Envío nacional estándar (2–4 días hábiles)</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Cobertura en toda Colombia</span>
+                  </div>
+                </div>
+                <span class="font-label text-label-lg text-light-tertiary tabular-nums">Gratis</span>
+              </label>
+
+              <label class="ship-card flex items-center justify-between gap-gutter-md rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md cursor-pointer hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="radio" name="shipping" value="14900" class="text-light-primary focus:ring-light-primary">
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-light-on-surface">Envío prioritario (24–48 horas)</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Despacho inmediato</span>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums">$14.900 COP</span>
+              </label>
+
+              <label class="ship-card flex items-center justify-between gap-gutter-md rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md cursor-pointer hover:bg-light-surface-container-low">
+                <div class="flex items-center gap-gutter-sm">
+                  <input type="radio" name="shipping" value="0" class="text-light-primary focus:ring-light-primary">
+                  <div class="flex flex-col">
+                    <span class="font-title text-title-md text-light-on-surface">Recoger en Taller SAICA — Pitalito</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Cra 1 #15-73 tercer piso, Barrio San Rafael</span>
+                  </div>
+                </div>
+                <span class="font-label text-label-lg text-light-tertiary tabular-nums">Gratis</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- 4. Método de pago Colombia -->
+          <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">4. Método de pago en Colombia</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <label class="pay-card flex items-center gap-gutter-sm rounded-sm border-2 border-light-primary bg-light-surface-container-low p-gutter-md cursor-pointer">
+                <input type="radio" name="payment" value="PSE" checked class="text-light-primary focus:ring-light-primary">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">PSE</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Débito desde tu banco</span>
+                </div>
+              </label>
+
+              <label class="pay-card flex items-center gap-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md cursor-pointer">
+                <input type="radio" name="payment" value="Nequi" class="text-light-primary focus:ring-light-primary">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Nequi</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Pago con tu celular</span>
+                </div>
+              </label>
+
+              <label class="pay-card flex items-center gap-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md cursor-pointer">
+                <input type="radio" name="payment" value="Daviplata" class="text-light-primary focus:ring-light-primary">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Daviplata</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Transferencia inmediata</span>
+                </div>
+              </label>
+
+              <label class="pay-card flex items-center gap-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md cursor-pointer">
+                <input type="radio" name="payment" value="Tarjeta" class="text-light-primary focus:ring-light-primary">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Tarjeta débito / crédito</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant">Visa, Mastercard, Amex</span>
+                </div>
+              </label>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Column: Order Summary -->
+        <aside class="lg:col-span-5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg lg:sticky lg:top-24">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Resumen de tu pedido</h2>
+
+          <div id="checkout-items" class="flex flex-col gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <!-- Renderizado dinámicamente por checkout.js -->
+          </div>
+
+          <!-- Promo Code -->
+          <div class="flex gap-gutter-sm">
+            <input id="promo-input" type="text" placeholder="Código promocional (ej. SAICA10)" aria-label="Código promocional" class="flex-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button id="apply-promo-btn" type="button" class="px-5 py-2 rounded-full border border-light-primary text-light-primary font-label text-label-lg hover:bg-light-surface-container">
+              Aplicar
+            </button>
+          </div>
+          <p id="promo-msg" role="status" class="hidden font-label text-label-sm text-light-tertiary">Código SAICA10 aplicado (-10%)</p>
+
+          <!-- Totals -->
+          <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+            <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+              <span>Subtotal</span>
+              <span id="subtotal-val" class="tabular-nums">$304.900 COP</span>
+            </div>
+            <div id="discount-row" class="hidden justify-between font-body text-body-md text-light-tertiary">
+              <span>Descuento (SAICA10)</span>
+              <span id="discount-val" class="tabular-nums">-$30.490 COP</span>
+            </div>
+            <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+              <span>Envío</span>
+              <span id="shipping-val" class="tabular-nums text-light-tertiary">Gratis</span>
+            </div>
+            <div class="flex justify-between items-baseline border-t border-light-outline-variant pt-gutter-sm">
+              <span class="font-title text-title-lg text-light-on-surface">Total a pagar</span>
+              <span id="total-val" class="font-headline text-headline-lg text-light-primary tabular-nums">$304.900 COP</span>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+            <span>Confirmar y pagar pedido</span>
+          </button>
+
+          <p class="font-body text-body-md text-light-on-surface-variant text-center">
+            ¿Dudas con tu talla o envío? <a href="https://wa.me/573144733197" target="_blank" rel="noopener noreferrer" class="text-light-tertiary font-semibold hover:underline">Escríbenos por WhatsApp</a>
+          </p>
+        </aside>
+
+      </form>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/573144733197" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con SAICA" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm px-5 py-3 rounded-full bg-light-tertiary text-light-on-tertiary shadow-lg hover:bg-light-tertiary-container transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span class="font-label text-label-lg">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script src="../assets/js/data/products.js" defer></script>
+  <script src="../assets/js/core/storage.js" defer></script>
+  <script src="../assets/js/core/app.js" defer></script>
+  <script src="../assets/js/pages/checkout.js" defer></script>
+</body>
+</html>

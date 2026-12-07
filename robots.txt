@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saicabycarolina.com/sitemap.xml

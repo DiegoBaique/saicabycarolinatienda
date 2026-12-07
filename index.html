@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es" data-base=".">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAICA — Moda femenina hecha para ti | Atelier en Pitalito, Huila</title>
+  <meta name="description" content="SAICA by Carolina: tienda de moda femenina y confección a medida desde Pitalito, Huila. Vestidos, lencería, trajes de baño, moda formal y casual con envíos a toda Colombia.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#993252">
+  <meta property="og:title" content="SAICA — Moda femenina hecha para ti">
+  <meta property="og:description" content="Diseñamos y confeccionamos prendas pensadas para tu cuerpo, tu estilo y la forma en que quieres sentirte. Envíos a toda Colombia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:image" content="assets/images/editorial/hero-saica-editorial.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "SAICA by Carolina",
+    "description": "Moda femenina hecha para ti. Diseño de colecciones en tallas estándar y confección a medida desde Pitalito, Huila.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Cra 1 #15-73 tercer piso, Barrio San Rafael",
+      "addressLocality": "Pitalito",
+      "addressRegion": "Huila",
+      "addressCountry": "CO"
+    },
+    "telephone": "+57 314 473 3197",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Top Promo Bar -->
+    <div class="bg-light-primary text-light-on-primary py-gutter-sm px-gutter-md md:px-page-margin">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+        <p class="font-label text-label-sm uppercase tracking-wider">
+          Envíos a toda Colombia · Confección a medida desde Pitalito, Huila
+        </p>
+        <p class="font-label text-label-sm hidden md:block">
+          10% OFF en tu primera compra · Código: SAICA10
+        </p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+          <a href="index.html" class="shrink-0 flex items-center" aria-label="SAICA Inicio">
+            <img src="assets/images/brand/logo-saica-header.png" alt="SAICA by Carolina" width="104" height="44" class="h-10 sm:h-11 w-auto object-contain">
+          </a>
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Navegación principal">
+          <a href="index.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1">Inicio</a>
+          <a href="pages/catalogo.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Colecciones</a>
+          <a href="pages/moda-a-medida.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Moda a medida</a>
+          <a href="#nuestra-historia" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Nuestra historia</a>
+          <a href="#contacto" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden md:flex items-center relative">
+            <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="header-search-input" type="search" placeholder="Buscar vestidos, lencería..." aria-label="Buscar prendas" class="w-56 rounded-full bg-light-surface-container-low border border-light-outline-variant pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+
+          <button id="header-favs-btn" type="button" aria-label="Ver favoritos" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </button>
+
+          <a href="pages/seguimiento.html" aria-label="Seguimiento de pedidos y políticas" title="Pedidos y políticas" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </a>
+
+          <button id="cart-open-btn" type="button" aria-label="Abrir bolsa de compras" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-badge" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-sm flex items-center justify-center tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+
+      <!-- Editorial Hero -->
+      <section class="relative overflow-hidden bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-center min-h-[600px]">
+          <div class="lg:col-span-6 px-gutter-md md:px-page-margin py-gutter-xl md:py-section z-10 flex flex-col gap-gutter-lg">
+            <span class="inline-flex self-start items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase">
+              Nueva Colección &amp; Atelier
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Moda femenina hecha para ti.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Diseñamos y confeccionamos prendas pensadas para tu cuerpo, tu estilo y la forma en que quieres sentirte. Descubre tu estilo y viste diferente.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="pages/catalogo.html" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:bg-light-primary-container active:scale-95">
+                <span>Ver colecciones</span>
+              </a>
+              <a href="pages/moda-a-medida.html" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container active:scale-95">
+                <span>Diseña tu prenda</span>
+              </a>
+              <a href="https://wa.me/573144733197" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-lg transition-transform duration-state-change hover:bg-light-tertiary-container active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>Comunicarme con un asesor</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 h-full min-h-[420px] sm:min-h-[460px] lg:min-h-[600px] relative">
+            <img src="assets/images/editorial/hero-saica-editorial.jpg" alt="Modelo con vestido midi de seda rosa en estudio luminoso de SAICA" width="896" height="1200" fetchpriority="high" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- Categorías Destacadas -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-primary">Categorías destacadas</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Explora nuestras colecciones</h2>
+          </div>
+          <a href="pages/catalogo.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-gutter-xs">
+            <span>Ver todo el catálogo</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-lg">
+          <a href="pages/catalogo.html?cat=lenceria" class="group flex flex-col gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="assets/images/categories/cat-lenceria.jpg" alt="Lencería femenina SAICA" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+            </div>
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Lencería</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Comodidad, estilo y personalidad.</p>
+            </div>
+          </a>
+
+          <a href="pages/catalogo.html?cat=trajes-de-bano" class="group flex flex-col gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="assets/images/categories/cat-trajes-bano.jpg" alt="Trajes de baño SAICA" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+            </div>
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Trajes de baño</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Playa, descanso y piscina.</p>
+            </div>
+          </a>
+
+          <a href="pages/catalogo.html?cat=vestidos" class="group flex flex-col gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="assets/images/categories/cat-vestidos.jpg" alt="Vestidos SAICA" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+            </div>
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Vestidos</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Prendas protagonistas para ti.</p>
+            </div>
+          </a>
+
+          <a href="pages/catalogo.html?cat=formal" class="group flex flex-col gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="assets/images/categories/cat-formal.jpg" alt="Moda formal SAICA" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+            </div>
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Moda formal</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Eventos y ocasiones especiales.</p>
+            </div>
+          </a>
+
+          <a href="pages/catalogo.html?cat=casual" class="group flex flex-col gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="aspect-[3/4] overflow-hidden rounded-sm bg-light-surface-container">
+              <img src="assets/images/categories/cat-casual.jpg" alt="Moda casual SAICA" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+            </div>
+            <div class="px-gutter-xs pb-gutter-xs flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Moda casual</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Día a día con identidad propia.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Productos Destacados & Tendencias -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-primary">Tendencias de temporada</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Prendas destacadas</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              Disponibles en tallas estándar para envío inmediato o confeccionadas a tu medida.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Producto 1 -->
+            <article class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="relative aspect-[3/4] overflow-hidden bg-light-surface-container">
+                <a href="pages/producto.html?id=vestido-midi-aurora-rosa" class="block w-full h-full">
+                  <img src="assets/images/categories/cat-vestidos.jpg" alt="Vestido Midi Aurora Rosa" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </a>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">-20%</span>
+                <button type="button" data-product-id="vestido-midi-aurora-rosa" aria-label="Guardar Vestido Midi Aurora Rosa en favoritos" class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col flex-1 gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Vestidos</span>
+                  <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant tabular-nums">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span> 4.9 (38)
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">
+                  <a href="pages/producto.html?id=vestido-midi-aurora-rosa" class="hover:text-light-primary transition-colors">Vestido Midi Aurora Rosa</a>
+                </h3>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-title text-title-md text-light-primary tabular-nums">$189.900 COP</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">$239.000</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">S</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">M</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">L</span>
+                  <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container font-label text-label-sm text-light-on-secondary-container">A medida</span>
+                </div>
+                <div class="mt-auto pt-gutter-sm flex flex-col gap-gutter-xs">
+                  <button type="button" data-product-id="vestido-midi-aurora-rosa" data-add-cart="Vestido Midi Aurora Rosa" data-price="189900" data-img="assets/images/categories/cat-vestidos.jpg" class="w-full py-2.5 px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span>Agregar al carrito</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Producto 2 -->
+            <article class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="relative aspect-[3/4] overflow-hidden bg-light-surface-container">
+                <a href="pages/producto.html?id=conjunto-encaje-carolina" class="block w-full h-full">
+                  <img src="assets/images/categories/cat-lenceria.jpg" alt="Conjunto Encaje Carolina" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </a>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Nuevo</span>
+                <button type="button" data-product-id="conjunto-encaje-carolina" aria-label="Guardar Conjunto Encaje Carolina en favoritos" class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col flex-1 gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Lencería</span>
+                  <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant tabular-nums">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span> 5.0 (24)
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">
+                  <a href="pages/producto.html?id=conjunto-encaje-carolina" class="hover:text-light-primary transition-colors">Conjunto Encaje Carolina</a>
+                </h3>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-title text-title-md text-light-primary tabular-nums">$115.000 COP</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">XS</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">S</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">M</span>
+                  <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container font-label text-label-sm text-light-on-secondary-container">A medida</span>
+                </div>
+                <div class="mt-auto pt-gutter-sm flex flex-col gap-gutter-xs">
+                  <button type="button" data-product-id="conjunto-encaje-carolina" data-add-cart="Conjunto Encaje Carolina" data-price="115000" data-img="assets/images/categories/cat-lenceria.jpg" class="w-full py-2.5 px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span>Agregar al carrito</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Producto 3 -->
+            <article class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="relative aspect-[3/4] overflow-hidden bg-light-surface-container">
+                <a href="pages/producto.html?id=traje-sastre-san-rafael" class="block w-full h-full">
+                  <img src="assets/images/categories/cat-formal.jpg" alt="Traje Sastre San Rafael" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </a>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">-15%</span>
+                <button type="button" data-product-id="traje-sastre-san-rafael" aria-label="Guardar Traje Sastre San Rafael en favoritos" class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col flex-1 gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Moda formal</span>
+                  <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant tabular-nums">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span> 4.8 (19)
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">
+                  <a href="pages/producto.html?id=traje-sastre-san-rafael" class="hover:text-light-primary transition-colors">Traje Sastre San Rafael</a>
+                </h3>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-title text-title-md text-light-primary tabular-nums">$245.000 COP</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">$289.000</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">S</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">M</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">L</span>
+                  <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container font-label text-label-sm text-light-on-secondary-container">A medida</span>
+                </div>
+                <div class="mt-auto pt-gutter-sm flex flex-col gap-gutter-xs">
+                  <button type="button" data-product-id="traje-sastre-san-rafael" data-add-cart="Traje Sastre San Rafael" data-price="245000" data-img="assets/images/categories/cat-formal.jpg" class="w-full py-2.5 px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span>Agregar al carrito</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Producto 4 -->
+            <article class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+              <div class="relative aspect-[3/4] overflow-hidden bg-light-surface-container">
+                <a href="pages/producto.html?id=enterizo-brisa-terracota" class="block w-full h-full">
+                  <img src="assets/images/categories/cat-trajes-bano.jpg" alt="Enterizo Brisa Terracota" loading="lazy" width="450" height="600" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+                </a>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm">En stock</span>
+                <button type="button" data-product-id="enterizo-brisa-terracota" aria-label="Guardar Enterizo Brisa Terracota en favoritos" class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center border border-light-outline-variant hover:text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-md flex flex-col flex-1 gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Trajes de baño</span>
+                  <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant tabular-nums">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span> 4.9 (31)
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">
+                  <a href="pages/producto.html?id=enterizo-brisa-terracota" class="hover:text-light-primary transition-colors">Enterizo Brisa Terracota</a>
+                </h3>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-title text-title-md text-light-primary tabular-nums">$148.000 COP</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">S</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">M</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">L</span>
+                  <span class="px-2 py-0.5 rounded-sm border border-light-outline-variant font-label text-label-sm text-light-on-surface">XL</span>
+                </div>
+                <div class="mt-auto pt-gutter-sm flex flex-col gap-gutter-xs">
+                  <button type="button" data-product-id="enterizo-brisa-terracota" data-add-cart="Enterizo Brisa Terracota" data-price="148000" data-img="assets/images/categories/cat-trajes-bano.jpg" class="w-full py-2.5 px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span>Agregar al carrito</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Callout Moda a Medida -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="rounded-lg bg-light-primary-container text-light-on-primary-container p-gutter-xl lg:p-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-wider">Confección personalizada</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-balance">
+              ¿Tienes una idea en mente?
+            </h2>
+            <p class="font-body text-body-lg max-w-prose text-pretty">
+              Cuéntanos qué quieres y trabajemos juntos para convertirla en una prenda diseñada especialmente para ti, con moldes a tus medidas y revisión de cada acabado.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-wrap lg:justify-end gap-gutter-md">
+            <a href="pages/moda-a-medida.html" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span>Diseña tu prenda</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nuestra Historia & La Esencia SAICA -->
+      <section id="nuestra-historia" class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase text-light-primary">Nuestra historia · Desde 2024</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance">
+              De una máquina familiar a una marca que sueña con vestir a mujeres a nivel nacional.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              SAICA nació en 2024 de la mano de Carolina Muñoz Delgado, impulsada por su amor por la costura y la inspiración de su hijo Ian Samuel —de cuya unión nace nuestro nombre.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Iniciamos con una inversión menor a un millón de pesos y una máquina familiar confeccionando moñas para el cabello. Con formación en el SENA y cinco cursos en Vicky Fashion, hoy creamos prendas a medida y colecciones en tallas estándar desde Pitalito, Huila.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+              <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+                <h3 class="font-title text-title-md text-light-primary">Calidad</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Materiales y acabados cuidados.</p>
+              </div>
+              <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+                <h3 class="font-title text-title-md text-light-primary">Confianza</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Prendas pensadas para ti.</p>
+              </div>
+              <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md col-span-2 sm:col-span-1">
+                <h3 class="font-title text-title-md text-light-primary">Servicio</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Atención cercana y personal.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <figure class="rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
+              <img src="assets/images/editorial/atelier-essence-1.jpg" alt="Manos trabajando y cortando telas en el taller SAICA" loading="lazy" width="600" height="448" class="w-full aspect-[4/3] object-cover">
+              <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface-variant">
+                Corte de telas y detalles de costura hechos a mano.
+              </figcaption>
+            </figure>
+            <figure class="rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant">
+              <img src="assets/images/editorial/atelier-essence-2.jpg" alt="Moldes, hilos y máquina de coser del atelier SAICA" loading="lazy" width="600" height="448" class="w-full aspect-[4/3] object-cover">
+              <figcaption class="p-gutter-md font-body text-body-md text-light-on-surface-variant">
+                Moldes exclusivos y confección desde Pitalito, Huila.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter & Medios de pago -->
+      <section id="contacto" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">Boletín SAICA</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Recibe nuevas colecciones y promociones</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Hablemos de tu próxima prenda: WhatsApp +57 314 473 3197 · Cra 1 #15-73 tercer piso, barrio San Rafael, Pitalito, Huila.
+            </p>
+          </div>
+          <form id="newsletter-form" class="lg:col-span-6 flex flex-col sm:flex-row gap-gutter-sm">
+            <input type="email" required placeholder="Ingresa tu correo electrónico" aria-label="Correo electrónico para boletín" class="flex-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-5 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <button type="submit" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span>Suscribirme</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-highest border-t border-light-outline-variant py-gutter-xl px-gutter-md md:px-page-margin">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <img src="assets/images/brand/logo-saica-footer.png" alt="SAICA" width="141" height="32" class="h-8 w-auto object-contain self-start">
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            SAICA Moda femenina | Diseño y confección a medida. Pitalito, Huila — Colombia.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Colecciones</h3>
+          <a href="pages/catalogo.html?cat=lenceria" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Lencería</a>
+          <a href="pages/catalogo.html?cat=trajes-de-bano" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Trajes de baño</a>
+          <a href="pages/catalogo.html?cat=vestidos" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Vestidos</a>
+          <a href="pages/catalogo.html?cat=formal" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Moda formal y casual</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Atención al cliente</h3>
+          <a href="pages/moda-a-medida.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Pedidos a medida</a>
+          <a href="pages/moda-a-medida.html#faq" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Preguntas frecuentes</a>
+          <a href="pages/seguimiento.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Seguimiento de pedidos</a>
+          <a href="pages/seguimiento.html#politicas-envio" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Envíos nacionales</a>
+          <a href="pages/seguimiento.html#cambios-devoluciones" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">Cambios y devoluciones</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface">Medios de pago Colombia</h3>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">PSE</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Nequi</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Daviplata</span>
+            <span class="px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Visa / Mastercard</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-xs">
+            Instagram · Facebook @saica_shop
+          </p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-light-on-surface-variant">© 2026 SAICA by Carolina. Todos los derechos reservados.</p>
+        <p class="font-body text-body-md text-light-on-surface-variant">Compra 100% segura</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/573144733197" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con SAICA" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm px-5 py-3 rounded-full bg-light-tertiary text-light-on-tertiary shadow-lg hover:bg-light-tertiary-container transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span class="font-label text-label-lg">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script src="assets/js/data/products.js" defer></script>
+  <script src="assets/js/core/storage.js" defer></script>
+  <script src="assets/js/core/app.js" defer></script>
+  <script src="assets/js/pages/home.js" defer></script>
+</body>
+</html>

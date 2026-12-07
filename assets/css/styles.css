@@ -1,0 +1,66 @@
+/* ==========================================================================
+   SAICA — Estilos Globales Compartidos
+   Design System: Editorial Minimalism (Playfair Display + Raleway + Red Hat Mono)
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Normalización de íconos Material Symbols */
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Enlace de salto accesible para navegación por teclado */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: #993252;
+  color: #ffffff;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+  outline: 2px solid #23191B;
+  outline-offset: 2px;
+}
+
+/* Indicador de foco visible accesible (WCAG AA) */
+:focus-visible {
+  outline: 2px solid #993252;
+  outline-offset: 2px;
+}
+
+/* Respetar preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
